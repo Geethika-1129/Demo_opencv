@@ -1,0 +1,21 @@
+<h3>Hello World</h3>
+<!-- <a href="{% url 'aboutus' %}">About us</a>
+<a href="{% url 'Service Page' %}">Service Page</a>
+<a href="{% url 'Contact Page' %}">Contact Page</a><br>
+Name = {{name}}<br>
+Roll No = {{stud_id}}<br>
+Branch = {{branch}}<br>
+Email = {{email_id}}<br>
+College = {{college}}<br>
+PHONE = {{phone}} -->
+<!-- jinja pattern -->
+
+<form action="{% url 'add' %}" method="POST">
+    {% csrf_token %}
+  <label for="fname">Enter a value1:</label>
+  <input type="text" id="fname" name="fvalue1"><br><br>
+  <label for="lname">Enter a value2:</label>
+  <input type="text" id="lname" name="fvalue2"><br><br>
+  
+  <input type="submit" value="Submit">
+</form>
